@@ -42,7 +42,8 @@ Student Performance Prediction is a Machine Learning project based on Supervised
 
 ## Model Comparison
 
-<img width="332" height="245" alt="graph" src="https://github.com/user-attachments/assets/2f486442-8cdf-4d28-9e85-efd974f9b4ca"/>
+<img width="332" height="245" alt="graph" src="https://github.com/user-attachments/assets/cdc5cf49-b09f-459b-a299-02e6d4b73b07" />
+
 
 ## 6. Input Features
 The project uses the following student-related features:
